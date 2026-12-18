@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOIR AI - Offline Assistant</title>
+  <link rel="stylesheet" href="Noir AI.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <h1 class="logo">NOIR <span>AI</span></h1>
+      <p class="subtitle">Your offline assistant</p>
+
+      <button id="newChat" class="new-chat">+ New Chat</button>
+
+      <h3>Topics</h3>
+      <div id="categories" class="categories"></div>
+
+      <div class="sidebar-bottom">
+        <button id="exportChat">Export Conversation</button>
+        <button id="clearHistory">Clear History</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header>
+        <div>
+          <h2>NOIR AI</h2>
+          <p>Offline knowledge assistant</p>
+        </div>
+        <span class="status">● Offline mode</span>
+      </header>
+
+      <section id="chat" class="chat">
+        <div class="welcome">
+          <h1>Welcome to NOIR AI</h1>
+          <p>Ask me about science, technology, mathematics, history and more.</p>
+          <div class="suggestions">
+            <button class="suggestion">What is artificial intelligence?</button>
+            <button class="suggestion">Explain photosynthesis</button>
+            <button class="suggestion">What is mathematics?</button>
+          </div>
+        </div>
+      </section>
+
+      <form id="chatForm" class="input-area">
+        <textarea id="userInput"
+          placeholder="Ask NOIR AI something..."
+          rows="1"></textarea>
+        <button type="submit">Send</button>
+      </form>
+
+      <p class="disclaimer">
+        NOIR AI runs locally in your browser. Its answers come from its built-in knowledge.
+      </p>
+    </main>
+  </div>
+
+  <script src="Noir AI.js"></script>
+</body>
+</html>
